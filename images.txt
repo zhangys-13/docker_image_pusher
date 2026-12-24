@@ -1,1 +1,1 @@
---platform=arm64 centos7.9.2009
+--platform=arm64 centos:centos7.9.2009
